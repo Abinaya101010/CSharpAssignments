@@ -1,0 +1,26 @@
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        char choice;
+
+        do
+        {
+            Console.Write("Enter a number to generate its multiplication table: ");
+            int number = int.Parse(Console.ReadLine());
+
+            Console.WriteLine($"\nMultiplication Table for {number}:");
+            for (int i = 1; i <= 10; i++)
+            {
+                Console.WriteLine($"{number} x {i} = {number * i}");
+            }
+
+            Console.Write("\nDo you want to try another number? (Y/N): ");
+            choice = char.Parse(Console.ReadLine().ToUpper());
+            Console.WriteLine();
+
+        } while (choice == 'Y');
+    }
+}
